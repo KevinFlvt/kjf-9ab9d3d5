@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+node_modules/
+.DS_Store
+# Photos d'origine : à garder hors du dépôt
+originals/

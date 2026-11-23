@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pour bibiche</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#E9EEF4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23C41E3A' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.className = "js locked";
+    /* Secours : si js/main.js n'arrive pas (réseau instable), on débloque quand même le défilement */
+    setTimeout(function () {
+      if (!window.__pj) { window.__unlocked = true; document.documentElement.classList.remove("locked"); }
+    }, 5000);
+  </script>
+</head>
+<body>
+<main id="story">
+
+  <!-- Le fil rouge : tracé et animé par js/main.js -->
+  <svg id="thread" aria-hidden="true" focusable="false">
+    <path id="thread-ghost" d=""/>
+    <path id="thread-line" d=""/>
+  </svg>
+
+  <!-- ÉCRAN 0 : accueil -->
+  <header class="hero" id="intro">
+    <h1>
+      <span class="hero__small">Joyeux anniversaire,</span>
+      <span class="hero__name">bibiche</span>
+    </h1>
+    <p class="hero__lead">Il paraît que tu es en croisière pour fêter cela. 🛳️</p>
+    <button class="btn btn--go" id="start" type="button">C'est parti</button>
+  </header>
+
+  <!-- ÉCRAN 1 : 2015 -->
+  <section class="beat" id="b-2015">
+    <p class="date" data-node>2015</p>
+    <h2>Une classe de seconde, deux inconnus.</h2>
+    <figure class="photo" style="--tilt:-2.5deg">
+      <img src="images/2015_faustin.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi en classe de seconde, 2015">
+      <figcaption>Seconde, 2015</figcaption>
+    </figure>
+    <p>On a aucune idée de ce qui nous attend.</p>
+  </section>
+
+  <!-- ÉCRAN 2 : les années amis -->
+  <section class="beat" id="b-amis">
+    <p class="date" data-node>2015 – 2019</p>
+    <h2>Quatre ans d'amitié.</h2>
+    <p>Les amis avec des délires que personnes ne peut comprendre.</p>
+    <figure class="photo" style="--tilt:2deg">
+      <img src="images/Amis_15_19.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi, entre amis, vers 2017">
+      <figcaption>Quand on était «&nbsp;juste amis&nbsp;»</figcaption>
+    </figure>
+    <p class="aside">Avec le recul, on aurais pu comprendre un peu plus vite.</p>
+  </section>
+
+  <!-- ÉCRAN 3 : décembre 2019 -->
+  <section class="beat" id="b-2019">
+    <p class="date date--heart" data-node>Décembre 2019</p>
+    <h2>Entre nous, quelque chose a changé.</h2>
+    <p>Deuxième année de licence.</p>
+    <figure class="photo" style="--tilt:-2deg">
+      <img src="images/dec_2019.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi, décembre 2019">
+      <figcaption>Décembre 2019</figcaption>
+    </figure>
+    <p>C'est la meilleure décision que j'ai jamais prise... ou que quelqu'un d'autre m'ai aidé à prendre 🙆.</p>
+  </section>
+
+  <!-- ÉCRAN 4 : nous, 2020 – 2023 (galerie à faire glisser) -->
+  <section class="beat" id="b-nous">
+    <p class="date" data-node>2020 – 2023</p>
+    <h2>Et ensuite, nous.</h2>
+    <p>Les bons jours, les moins bons, les fous rires. Chaque moment était meilleur parce que tu étais là.</p>
+    <div class="strip" role="region" aria-label="Photos de 2020 à 2023, à faire glisser" tabindex="0">
+      <figure class="photo" style="--tilt:-2deg">
+        <img src="images/carousel_1.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi, 2020">
+        <figcaption><b>2021</b> Nooon le boug est bg !</figcaption>
+      </figure>
+      <figure class="photo" style="--tilt:1.8deg">
+        <img src="images/carousel_2.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi, 2021">
+        <figcaption><b>2022</b> Comme on est des pirates </figcaption>
+      </figure>
+      <figure class="photo" style="--tilt:-1.4deg">
+        <img src="images/carousel_3.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi en voyage, 2022">
+        <figcaption><b>2023</b> Habla español en Barcelona </figcaption>
+      </figure>
+      <figure class="photo" style="--tilt:2.4deg">
+        <img src="images/carousel_4.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi en soirée avec des amis, 2022">
+        <figcaption><b>2024</b> Attention on va tomber !</figcaption>
+      </figure>
+      <figure class="photo" style="--tilt:-2.2deg">
+        <img src="images/carousel_5.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Jessie et moi, week-end en 2023">
+        <figcaption><b>2025</b> De l'équilibre et du style </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ÉCRAN 5 : Toulouse, 2024 -->
+  <section class="beat" id="b-toulouse">
+    <p class="date" data-node>2024</p>
+    <h2>Toulouse, notre premier chez-nous.</h2>
+    <p> Après tant de temps tu as enfin décider de me rejoindre à Toulouse.</p>
+    <div class="duo">
+      <figure class="photo" style="--tilt:-3deg">
+        <img src="images/kaz.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Les cartons de notre emménagement à Toulouse, 2024">
+        <figcaption>Déco minimaliste dira-t-on.</figcaption>
+      </figure>
+      <figure class="photo" style="--tilt:2.5deg">
+        <img src="images/premier_appart.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Notre première soirée dans l'appartement, 2024">
+        <figcaption>La famille réuni.</figcaption>
+      </figure>
+    </div>
+    <p>Mais c'est là que j'ai compris que «&nbsp;chez moi&nbsp;», c'est surtout toi.</p>
+    <p class="aside">(Et que tu ranges beaucoup mieux que moi.)</p>
+  </section>
+
+  <!-- ÉCRAN 6 : ce que j'aime chez toi -->
+  <section class="beat" id="b-aime">
+    <p class="date" data-node>Aujourd'hui</p>
+    <h2>Ce que j'aime chez toi.</h2>
+    <ul class="loves">
+      <li>Tes yeux remplient d'amour lorsqu'ils me regardent.</li>
+      <li>Tes délires de dinosaures dans le salon.</li>
+      <li>Peut-être ce que tu appelles «&nbsp;chauffé-chauffé&nbsp;». 🤷</li>
+    </ul>
+    <figure class="photo" style="--tilt:-2deg">
+      <img src="images/bibiche.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Portrait de Jessie">
+      <figcaption>Toi.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ÉCRAN 7 : transition -->
+  <section class="beat numbers" id="b-chiffres">
+    <p class="big"><span class="big__n">11</span> ans que je te connais.</p>
+    <p class="big"><span class="big__n">7</span> ans que je t'aime officiellement.</p>
+    <p class="aside big__end">Et pourtant, il me reste une question.</p>
+  </section>
+
+  <!-- ÉCRAN 8 : la question -->
+  <section class="ask" id="b-ask">
+    <svg class="ring" viewBox="0 0 160 170" width="160" height="170" aria-hidden="true" focusable="false">
+      <circle class="ring__band" cx="80" cy="110" r="48"/>
+      <g transform="translate(80 50)"><g class="gem">
+        <path class="gem__sparkle" d="M0 -27V-21M-23 -15L-18.5 -11M23 -15L18.5 -11M-27 3H-21M27 3H21"/>
+        <path class="gem__body" d="M-15 -8L-9 -17H9L15 -8L0 14Z"/>
+        <path class="gem__facets" d="M-15 -8H15M-9 -17L-4 -8L0 14L4 -8L9 -17M-4 -8H4"/>
+      </g></g>
+    </svg>
+    <h2 id="q">Jessie, <span class="nb">veux-tu</span> m'épouser&nbsp;?</h2>
+    <p class="hint" id="hint" aria-live="polite"></p>
+    <div class="answers">
+      <button class="btn btn--yes" id="yes" type="button">Oui</button>
+      <span class="slot"><button class="btn btn--no" id="no" type="button">Non</button></span>
+    </div>
+  </section>
+
+  <!-- ÉCRAN 9 : après le « oui » (caché tant qu'elle n'a pas répondu) -->
+  <section class="finale" id="finale" hidden>
+    <svg class="heart" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+    <h2>Tu fais de moi l'homme le plus heureux du monde.</h2>
+    <figure class="photo" style="--tilt:-2deg">
+      <img src="images/reve.jpeg" width="800" height="1000" loading="lazy" decoding="async" alt="Portrait de Jessie">
+      <figcaption>Tu viens de réaliser ton plus grand rêve ! 😄</figcaption>
+    </figure>
+    <p>Et la suite de notre histoire, on l'écrit à deux.</p>
+    <p class="aside">Joyeux anniversaire, mon amour.</p>
+    <!-- LA SUITE DE L'HISTOIRE : ajouter ici les prochains écrans -->
+  </section>
+
+</main>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="js/main.js"></script>
+</body>
+</html>
