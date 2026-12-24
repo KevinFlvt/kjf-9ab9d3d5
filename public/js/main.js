@@ -12,8 +12,8 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const dev = /[?&]dev\b/.test(location.search);
 
-  const username = 'Jessie';
-  const password = 'Kevin';
+  const identifiant = 'Jessie';
+  const pswd = 'Kevin';
 
   window.__pj = true; // signale au secours de index.html que le script est bien chargé
 
@@ -25,7 +25,7 @@
     event.preventDefault();
     const username = $('#login-id').value;
     const password = $('#login-password').value;
-    if (username === this.username && password === this.password) {
+    if (username === identifiant && password === pswd) {
       login.hidden = true;
       root.classList.remove('auth-locked');
       main.inert = false;
