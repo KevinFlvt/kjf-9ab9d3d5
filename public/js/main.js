@@ -12,7 +12,42 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const dev = /[?&]dev\b/.test(location.search);
 
+  const username = 'Jessie';
+  const password = 'Kevin';
+
   window.__pj = true; // signale au secours de index.html que le script est bien chargé
+
+  const login = $('#login');
+  const loginForm = $('#login-form');
+  const loginError = $('#login-error');
+  const loginFields = [$('#login-id'), $('#login-password'), $('button[type="submit"]', loginForm)];
+  loginForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const username = $('#login-id').value;
+    const password = $('#login-password').value;
+    if (username === this.username && password === this.password) {
+      login.hidden = true;
+      root.classList.remove('auth-locked');
+      main.inert = false;
+      main.removeAttribute('aria-hidden');
+      $('#start').focus();
+      return;
+    }
+    loginError.hidden = false;
+    $('#login-password').value = '';
+    $('#login-password').focus();
+  });
+  loginForm.addEventListener('input', () => { loginError.hidden = true; });
+  loginForm.addEventListener('keydown', (event) => {
+    if (event.key !== 'Tab') return;
+    if (event.shiftKey && document.activeElement === loginFields[0]) {
+      event.preventDefault();
+      loginFields[2].focus();
+    } else if (!event.shiftKey && document.activeElement === loginFields[2]) {
+      event.preventDefault();
+      loginFields[0].focus();
+    }
+  });
 
   // Le mode ?dev saute l'écran verrouillé et surligne les textes à compléter
   if (dev) { root.classList.add('dev'); root.classList.remove('locked'); }
@@ -173,10 +208,14 @@
   const theme = $('meta[name="theme-color"]');
   const lines = [
     'Hop, raté 😏',
+    'Awa sa pa possib',
     'Pas par là…',
     'Tu es sûre ? 🤨',
-    'Cette option est en maintenance.',
-    'Option indisponible 😌'
+    `Je ne fais qu'acte de présence`,
+    'Tchiiiip',
+    'Boum ça décolle.',
+    'Option indisponible 😌',
+    
   ];
   let dodges = 0;
   let loose = false;

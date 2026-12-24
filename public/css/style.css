@@ -76,6 +76,49 @@ html {
   transition: background-color .9s ease;
 }
 html.locked, html.locked body { overflow: hidden; height: 100%; }
+html.auth-locked, html.auth-locked body { overflow: hidden; height: 100%; }
+
+.login {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  padding: max(24px, env(safe-area-inset-top)) 22px max(24px, env(safe-area-inset-bottom));
+  background: var(--bg);
+  color: var(--ink);
+}
+.login__card {
+  width: min(100%, 380px);
+  padding: clamp(24px, 7vw, 36px);
+  border-radius: 24px;
+  background: var(--paper);
+  box-shadow: 0 24px 80px rgba(20, 35, 59, .18);
+}
+.login__card h1 {
+  margin-bottom: .6rem;
+  font-size: clamp(2rem, 9vw, 2.8rem);
+}
+.login__card > p { margin-bottom: 1.2rem; }
+.login__card label {
+  display: block;
+  margin: .9rem 0 .25rem;
+  font: 700 .95rem/1.3 var(--display);
+}
+.login__card input {
+  width: 100%;
+  min-height: 3.2rem;
+  padding: .65rem .8rem;
+  border: 1px solid var(--track);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1.1rem var(--text);
+}
+.login__card input:focus-visible { outline: 3px solid var(--thread); outline-offset: 2px; }
+.login__card .login__error { margin: .8rem 0 0; color: var(--thread); }
+.login__submit { width: 100%; }
 
 body {
   margin: 0;
