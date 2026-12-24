@@ -116,9 +116,6 @@ direct ne peut pas passer ensuite à l'intégration Git.
 
 L'interface de Cloudflare évolue : si un libellé a changé, suis la documentation à jour.
 
-**Ce que « privé » veut dire ici.** La page n'est pas indexée (`noindex` dans la page, `robots.txt`, en-tête
-`X-Robots-Tag`), ne contient aucun outil de statistiques et n'envoie pas de référent. Mais **toute personne qui a le lien
-peut l'ouvrir** : ce n'est pas un contrôle d'accès. Évite les photos très intimes et ne partage pas l'adresse.
 
 ## 5. Version de secours hors ligne
 
